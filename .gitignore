@@ -1,1 +1,36 @@
 
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code Settings
+.vscode/
+
+# IDE Files
+.idea/
+*.sublime-workspace
+
+# Temporary Files
+*.tmp
+*.log
+*.bak
+
+# System Files
+$RECYCLE.BIN/
+
+# Environment Files
+.env
+.env.local
+
+# Build Files
+dist/
+build/
+
+# Dependencies (if using Node.js)
+node_modules/
+
+# Backup Files
+*.old
+*.orig
+
